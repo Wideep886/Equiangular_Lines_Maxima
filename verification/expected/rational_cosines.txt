@@ -1,0 +1,10 @@
+1/6 K4: coronal -4, one negative direction, orders 7--7
+1/6 K3,3: coronal -6, one negative direction, orders 11--31
+1/6 K4-e: coronal -32, one negative direction, orders 35--159
+1/6 L + K1,6: coronal -127, one negative direction, orders 139--643
+1/6 L: coronal -186, one negative direction, orders 191--931
+1/6 X2: coronal -2140/3, one negative direction, orders 743--2183
+1/6: all 545 orders 7 through 2183 checked
+1/4 claw: bound -36/25 with 22 nonneighbors
+1/4 path: bound -8/49 with 46 nonneighbors
+1/4 triangle: bound -3/20 with 7 nonneighbors

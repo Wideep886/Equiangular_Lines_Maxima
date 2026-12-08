@@ -1,0 +1,4 @@
+McKay graph6 SHA-256: b899979459e6304bfff848d112d0ac8d738c837e5e21dc6e9d310a386aee8be6
+28 strongly regular graph identities and 26 norm-four witnesses verified
+Record 27: W(3,3) line graph, determinant 12582912, 80 norm-five vectors and no shorter nonzero vectors
+Record 28: W(3,3) point graph, determinant 15925248, 80 norm-five vectors and no shorter nonzero vectors

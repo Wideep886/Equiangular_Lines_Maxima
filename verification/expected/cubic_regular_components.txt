@@ -1,0 +1,5 @@
+Cubic root intervals, irreducibility modulo 3, and order congruence verified
+Row 1: zero resolvent change, vertex change 48
+Row 2: zero resolvent change, vertex change 12
+Row 3: zero resolvent change, vertex change -332
+Full attainment residue d = 2 modulo 4; regular-component residue d = 2 modulo 12

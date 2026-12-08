@@ -1,0 +1,16 @@
+Punctured Golay code: 4096 words, 253 heptads
+Leech evaluation code: 8388608 words
+Weight 0: 1
+Weight 100: 11178
+Weight 112: 37950
+Weight 128: 1536975
+Weight 132: 2608200
+Weight 144: 2608200
+Weight 148: 1536975
+Weight 164: 37950
+Weight 176: 11178
+Weight 276: 1
+All 11178 minimum words have lifts of squared norm 5/3
+One minimum word: 176 blocks, 15400 block pairs verified
+All anchor block pairs: ternary Gram matrix with determinant 5/2
+Section count using anchor transitivity: 172141200; stabilizer order: 2880

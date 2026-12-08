@@ -1,0 +1,2 @@
+57 lines, cosine 1/5, rank 18 verified.
+Squared lattice minimum 4 verified for this construction.

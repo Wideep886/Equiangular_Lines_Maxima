@@ -1,0 +1,8 @@
+B.32: 1056 full rectangular selections, ranks 7 (48) and 8 (1008)
+B.32: both triangle spaces lie in each of those spans
+A.23/B.37: n=3, 6 words, rank counts 6 (2)
+A.23/B.37: n=4, 7 words, rank counts 7 (11)
+A.23/B.37: n=4, 8 words, rank counts 7 (3), 8 (6)
+B.37: each rank-seven full edge selection has the two-plus-two normal
+B.33: 96 full tetrahedron–cross-polytope selections, all rank 6
+B.33: an annihilator zero on the tetrahedron is zero on the mean and cross factors

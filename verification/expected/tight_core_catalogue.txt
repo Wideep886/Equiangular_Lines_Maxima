@@ -1,0 +1,4 @@
+Spence catalogue SHA-256: f650184958f02b626eb7505b882ec6153450d42a17ddfc6df82b4a96d0ce327f
+227 tight cores verified; 226 have a signed six-column square-four vector
+Record 1: 240 signed projections and 7560 compatible unordered pairs
+All 15120 compatible triples in record 1 give an exact square-four vector

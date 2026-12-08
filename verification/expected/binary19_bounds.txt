@@ -1,0 +1,6 @@
+Golay: all 4,096 words and 42,504 five-subsets checked
+Quintets: 2,024 residual designs and 42,504 one-coordinate markings checked
+Triples: complementary partitions and all 12,144 S(2,3,15) designs checked
+Dodecads: all 2,576 families of complementary partitions checked
+Sign cells: capacities 5, 4, 2; triple span and fixed-sign bounds checked
+Dimension 19: projection-support and integer bounds checked for target 73

@@ -1,0 +1,27 @@
+GJTW v1 source SHA-256: a211944b184b5b977fb86af99d5218575cae46608d1ffba9fa47419d87e61d16
+Order 5: 1 records, minimum published endpoint rank 5
+Order 6: 6 records, minimum published endpoint rank 6
+Order 7: 25 records, minimum published endpoint rank 6
+Order 8: 82 records, minimum published endpoint rank 6
+Order 9: 294 records, minimum published endpoint rank 7
+Order 10: 1047 records, minimum published endpoint rank 7
+Order 11: 3533 records, minimum published endpoint rank 8
+Order 12: 8929 records, minimum published endpoint rank 8
+Order 13: 14921 records, minimum published endpoint rank 8
+Order 14: 15799 records, minimum published endpoint rank 8
+Order 15: 10555 records, minimum published endpoint rank 9
+Order 16: 5030 records, minimum published endpoint rank 10
+Order 17: 2034 records, minimum published endpoint rank 11
+Order 18: 831 records, minimum published endpoint rank 12
+Order 19: 325 records, minimum published endpoint rank 13
+Order 20: 140 records, minimum published endpoint rank 13
+Order 21: 63 records, minimum published endpoint rank 14
+Order 22: 31 records, minimum published endpoint rank 14
+Order 23: 13 records, minimum published endpoint rank 15
+Order 24: 6 records, minimum published endpoint rank 15
+Order 25: 3 records, minimum published endpoint rank 25
+Order 26: 2 records, minimum published endpoint rank 26
+Order 27: 2 records, minimum published endpoint rank 27
+Order 28: 1 records, minimum published endpoint rank 28
+Published catalogue: 63673 records, orders 5 through 28
+Unique order-28 record: S + 3I is positive semidefinite of rank 7

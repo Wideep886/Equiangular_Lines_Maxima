@@ -1,0 +1,6 @@
+Nonad section 0/1, equal positions 0,1: 512 prefixes certify 2,097,152 maximum selections
+Nonad section 0/1, equal positions 0,2: 512 prefixes certify 2,097,152 maximum selections
+Nonad section 0/1, equal positions 1,2: 512 prefixes certify 2,097,152 maximum selections
+Nonad section 1/0, equal positions 0,1: 512 prefixes certify 2,097,152 maximum selections
+Nonad section 1/0, equal positions 0,2: 512 prefixes certify 2,097,152 maximum selections
+Nonad section 1/0, equal positions 1,2: 512 prefixes certify 2,097,152 maximum selections

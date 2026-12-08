@@ -1,0 +1,7 @@
+All 256 archived octacode words map to companion equation (66)
+Companion B.36: Type 8, archive scale 4 record 00
+scale 4 index 0: axes 288, integral rank 20, cells 9; all edges and binary kernels agree
+Companion B.39: Type 10, archive scale 4 record 01
+scale 4 index 1: axes 288, integral rank 20, cells 10; all edges and binary kernels agree
+scale4-record00.in n=288 d=20 zero cap=63 nonzero normals=276 first=276 pairs=0 twoPass=0 triples=0
+scale4-record01.in n=288 d=20 zero cap=62 nonzero normals=200 first=200 pairs=0 twoPass=0 triples=0

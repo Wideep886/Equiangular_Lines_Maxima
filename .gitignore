@@ -6,3 +6,6 @@ __pycache__/
 !/dimension-*/paper/*.pdf
 /paper/*
 !/paper/*.pdf
+!/paper/companions/
+/paper/companions/*
+!/paper/companions/*.pdf

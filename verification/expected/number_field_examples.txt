@@ -1,0 +1,3 @@
+Q(sqrt(105)): both minimal polynomials, the nine-line quotient, and the residues checked
+Appendix A: the three-point quotient and the polynomial 3T^2 - 1 checked
+Appendix A: the quadratic interpolation, spectral inequality, and residue class checked

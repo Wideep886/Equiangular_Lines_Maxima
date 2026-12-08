@@ -1,0 +1,14 @@
+15 edges, 15 perfect matchings, 6 factorizations, 30 incidence flags
+Dimension 45, sign subspace rank 21, quotient dimension 24
+Cycle lengths (1, 1, 1, 1, 1, 1): 1 permutations, 16777216 fixed cosets each
+Cycle lengths (2, 1, 1, 1, 1): 15 permutations, 0 fixed cosets each
+Cycle lengths (2, 2, 1, 1): 45 permutations, 8192 fixed cosets each
+Cycle lengths (2, 2, 2): 15 permutations, 32768 fixed cosets each
+Cycle lengths (3, 1, 1, 1): 40 permutations, 1024 fixed cosets each
+Cycle lengths (3, 2, 1): 120 permutations, 0 fixed cosets each
+Cycle lengths (3, 3): 40 permutations, 256 fixed cosets each
+Cycle lengths (4, 1, 1): 90 permutations, 0 fixed cosets each
+Cycle lengths (4, 2): 90 permutations, 0 fixed cosets each
+Cycle lengths (5, 1): 144 permutations, 16 fixed cosets each
+Cycle lengths (6,): 120 permutations, 32 fixed cosets each
+Burnside sum: 17694720 / 720 = 24576 orbits

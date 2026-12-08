@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.zip binary
+/dimension-*/reproduction/audit/** -text
+/dimension-*/reproduction/MANIFEST.sha256 text eol=lf
